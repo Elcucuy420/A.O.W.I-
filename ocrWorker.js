@@ -1,0 +1,1 @@
+// shim; OCR handled in main via Tesseract.js CDN\n

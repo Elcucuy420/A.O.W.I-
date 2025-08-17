@@ -1,0 +1,13 @@
+:root{
+  --bg:#0a0b0e; --panel:#101217; --edge:#1a1f2b; --ink:#f3f5fa;
+  --good:#22c55e; --bad:#ef4444; --warn:#f59e0b; --mut:#9aa5b6;
+}
+body{background:var(--bg);color:var(--ink);font-family:Arial, sans-serif;margin:0;padding:0}
+header{padding:12px;text-align:center;border-bottom:1px solid var(--edge)}
+main{padding:16px}
+button{background:var(--good);color:white;padding:8px 16px;border:none;border-radius:4px;cursor:pointer}
+#results{margin-top:20px;display:grid;gap:12px}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:8px;padding:16px}
+.card h2{margin:0 0 8px 0}
+.long{color:var(--good)} .short{color:var(--bad)}
+.entry{color:var(--good)} .stop{color:var(--bad)} .tp{color:var(--warn)}
